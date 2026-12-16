@@ -9,5 +9,5 @@ permalink: /group/
 <!-- EDIT STUDENT NAMES HERE: one "- Name" per line.
      To link a name to a web page: - [Name](https://their-page.com) -->
 
-- Student A
-- Student B
+- Jacob Ruben (Physics, 2027)
+- Teddy Kim (Mathematics, 2028)
