@@ -1,0 +1,1 @@
+<li>{{ include.p.authors }}, {% if include.p.url %}<a href="{{ include.p.url }}">{{ include.p.title }}</a>{% else %}{{ include.p.title }}{% endif %}, <i>{{ include.p.venue }}</i>, {{ include.p.year }}{% if include.p.note %} ({{ include.p.note }}){% endif %}</li>

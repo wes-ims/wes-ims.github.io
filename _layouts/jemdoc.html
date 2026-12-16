@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.url == "/" %}{{ site.title }}{% else %}{{ page.title }} - {{ site.title }}{% endif %}</title>
+<meta name="description" content="{{ site.description | escape }}">
+<link rel="stylesheet" href="{{ '/assets/css/jemdoc.css' | relative_url }}">
+</head>
+<body>
+<div id="layout">
+<nav id="layout-menu">
+{% for c in site.data.menu %}
+<div class="menu-section">
+<div class="menu-category">{% if c.url %}<a href="{{ c.url | relative_url }}"{% if c.url == page.url %} class="current"{% endif %}>{{ c.category }}</a>{% else %}{{ c.category }}{% endif %}</div>
+{% for i in c.items %}<div class="menu-item"><a href="{{ i.url | relative_url }}"{% if i.url == page.url %} class="current"{% endif %}>{{ i.title }}</a></div>
+{% endfor %}</div>
+{% endfor %}
+</nav>
+<main id="layout-content">
+<h1>{{ page.title }}</h1>
+{{ content }}
+<div id="footer">Page generated {{ site.time | date: "%Y-%m-%d" }}.</div>
+</main>
+</div>
+</body>
+</html>

@@ -1,0 +1,248 @@
+# All papers, NEWEST FIRST.
+# The Main page shows the 5 newest papers and patents combined; every paper appears on the Papers page.
+# To add a paper, copy an entry, paste it at the top, and edit it.
+# type is "journal" or "conference". url and note are optional.
+
+- type: conference
+  year: 2026
+  authors: "J. Reinke, M. Gnerlich, A. Brown, V. Gund, D. Effa"
+  title: "MEMS Gyroscope Errors During Vibration"
+  venue: "IEEE International Symposium on Inertial Sensors and Systems (INERTIAL)"
+  url: "https://doi.org/10.1109/inertial69196.2026.11558098"
+  note: "invited"
+
+- type: journal
+  year: 2025
+  authors: "K. Nomoto, J. Casamento, T.-S. Nguyen, L. Li, H. Lee, C. Savant, A. Hickman, T. Maeda, J. Encomendero, V. Gund, T. Vasen, S. Afroz, D. Hannan, J. Hwang, D. Jena, H. G. Xing"
+  title: "AlScN/GaN HEMTs with 4 A/mm on-current and maximum oscillation frequency &gt;130 GHz"
+  venue: "Applied Physics Express"
+  url: "https://doi.org/10.35848/1882-0786/ada86b"
+
+- type: journal
+  year: 2025
+  authors: "S. Sandeep, R. M. R. Pinto, J. Rudresh, V. Gund, K. K. Nagaraja, K. B. Vinayakumar"
+  title: "Piezoelectric aluminum nitride thin films for CMOS compatible MEMS: Sputter deposition and doping"
+  venue: "Critical Reviews in Solid State and Materials Sciences"
+  url: "https://doi.org/10.1080/10408436.2024.2406247"
+
+- type: journal
+  year: 2024
+  authors: "C. Savant, V. Gund, K. Nomoto, T. Maeda, S. Jadhav, J. Lee, M. Ramesh, E. Kim, T.-S. Nguyen, Y.-H. Chen, J. Casamento, F. Rana, A. Lal, H. G. Xing, D. Jena"
+  title: "Ferroelectric AlBN films by molecular beam epitaxy"
+  venue: "Applied Physics Letters"
+  url: "https://doi.org/10.1063/5.0181217"
+  note: "Editor’s Pick and cover article"
+
+- type: conference
+  year: 2023
+  authors: "J. Casamento, K. Nomoto, T.-S. Nguyen, H. Lee, C. Savant, L. Li, A. Hickman, T. Maeda, Y.-T. Shao, J. Encomendero, V. Gund, T. Vasen, S. Afroz, D. Hannan, D. Muller, H. G. Xing, D. Jena"
+  title: "AlScN High Electron Mobility Transistors: Integrating High Piezoelectric, High K Dielectric, and Ferroelectric Functionality"
+  venue: "IEEE BiCMOS and Compound Semiconductor Integrated Circuits and Technology Symposium (BCICTS)"
+  url: "https://doi.org/10.1109/bcicts54660.2023.10310921"
+  note: "invited"
+
+- type: conference
+  year: 2023
+  authors: "S. Jadhav, V. Gund, M. Ramesh, D. Jena, A. Lal"
+  title: "Design and Implementation of an AlScN-Based FeMEMS Multiplier for In-Memory Computing Applications"
+  venue: "IEEE International Symposium on Applications of Ferroelectrics (ISAF)"
+  url: "https://doi.org/10.1109/isaf53668.2023.10265327"
+
+- type: conference
+  year: 2023
+  authors: "L. Ivy, Y. Xie, T. Lobo, V. Gund, B. Davaji, M. Garud, P. Doerschuk, A. Lal"
+  title: "Feature-Based Machine Learning for Predicting Resistances in Printed Electronics"
+  venue: "IEEE International Conference on Flexible, Printable Sensors and Systems (FLEPS)"
+  url: "https://doi.org/10.1109/fleps57599.2023.10220406"
+
+- type: conference
+  year: 2023
+  authors: "S. Jadhav, V. Gund, A. Lal"
+  title: "Programmable Ferroelectric HZO NEMS Mechanical Multiplier for in-Memory Computing"
+  venue: "IEEE International Conference on Micro Electro Mechanical Systems (MEMS)"
+  url: "https://doi.org/10.1109/mems49605.2023.10052285"
+
+- type: journal
+  year: 2022
+  authors: "S. Jadhav, V. Gund, B. Davaji, D. Jena, H. G. Xing, A. Lal"
+  title: "HZO-based FerroNEMS MAC for in-memory computing"
+  venue: "Applied Physics Letters"
+  url: "https://doi.org/10.1063/5.0120629"
+
+- type: journal
+  year: 2022
+  authors: "R. M. R. Pinto, V. Gund, R. A. Dias, K. K. Nagaraja, K. B. Vinayakumar"
+  title: "CMOS-Integrated Aluminum Nitride for MEMS Applications: A Review"
+  venue: "Journal of Microelectromechanical Systems"
+
+- type: journal
+  year: 2022
+  authors: "J. Casamento, H. Lee, T. Maeda, V. Gund, L. van Deurzen, A. Lal, D. Jena, H. G. Xing"
+  title: "Epitaxial Sc<sub>x</sub>Al<sub>1−x</sub>N on GaN exhibits attractive high-K Dielectric Properties"
+  venue: "Applied Physics Letters"
+
+- type: journal
+  year: 2022
+  authors: "R. M. R. Pinto, V. Gund, C. Calaza, K. K. Nagaraja, K. B. Vinayakumar"
+  title: "Piezoelectric Aluminum Nitride Thin-Films: A Review of Wet and Dry Etching Techniques"
+  venue: "Microelectronic Engineering"
+
+- type: conference
+  year: 2022
+  authors: "J. Casamento, K. Nomoto, T.-S. Nguyen, H. Lee, C. Savant, L. Li, A. Hickman, T. Maeda, J. Encomendero, V. Gund, A. Lal, J. C. M. Hwang, H. G. Xing, D. Jena"
+  title: "FerroHEMTs: High-Current and High-Speed All-Epitaxial AlScN/GaN Ferroelectric Transistors"
+  venue: "IEEE International Electron Devices Meeting (IEDM)"
+
+- type: conference
+  year: 2022
+  authors: "L. Ivy, V. Gund, B. Davaji, C. Ospina, D. Ni, P. Doerschuk, A. Lal"
+  title: "Laser-Induced Graphene Pressure Sensors Manufactured via Inkjet PCB Printer"
+  venue: "IEEE International Conference on Flexible, Printable Sensors and Systems (FLEPS)"
+
+- type: conference
+  year: 2022
+  authors: "V. Gund, K. Nomoto, H. G. Xing, D. Jena, A. Lal"
+  title: "Intrinsically Switchable GHz Ferroelectric ScAlN SAW Resonators"
+  venue: "IEEE International Symposium on Applications of Ferroelectrics (ISAF)"
+  url: "https://doi.org/10.1109/isaf51494.2022.9870089"
+
+- type: conference
+  year: 2022
+  authors: "V. Gund, B. Davaji, S. Jadhav, H. Lee, D. Jena, H. G. Xing, A. Lal"
+  title: "Multi-level Analog Programmable Graphene Resistive Memory with Fractional Channel Ferroelectric Switching in Hafnium Zirconium Oxide"
+  venue: "IEEE Frequency Control Symposium (FCS)"
+  url: "https://par.nsf.gov/servlets/purl/10411631"
+
+- type: conference
+  year: 2022
+  authors: "D. Ni, V. Gund, A. Lal"
+  title: "Kilo-Volt Pyroelectric Voltage Generation and Electrostatic Actuation with Fluidic Heating"
+  venue: "Hilton Head Solid-State Sensors, Actuators and Microsystems Workshop"
+
+- type: conference
+  year: 2022
+  authors: "L. Ivy, V. Gund, B. Davaji, C. Ospina, D. Ni, P. Doerschuk, A. Lal"
+  title: "Laser-Induced Graphene Pressure Sensors Manufactured via Inkjet PCB Printer"
+  venue: "Hilton Head Solid-State Sensors, Actuators and Microsystems Workshop"
+
+- type: conference
+  year: 2022
+  authors: "A. Baskota, L. Ivy, C. Ospina, J. Kuo, J. H. Hwang, V. Gund, B. Davaji, P. Doerschuk, A. Lal"
+  title: "In-Situ Ultrasonic Imaging of Printed Electronics Ink Deposition and Curing"
+  venue: "Hilton Head Solid-State Sensors, Actuators and Microsystems Workshop"
+
+- type: journal
+  year: 2021
+  authors: "J. Casamento, V. Gund, H. Lee, K. Nomoto, T. Maeda, B. Davaji, M. J. Asadi, J. Wright, Y.-T. Shao, D. A. Muller, A. Lal, H. G. Xing, D. Jena"
+  title: "Ferroelectricity in Polar ScAlN/GaN Epitaxial Semiconductor Heterostructures"
+  venue: "arXiv:2105.10114"
+  url: "https://arxiv.org/abs/2105.10114"
+
+- type: journal
+  year: 2021
+  authors: "K. B. Vinayakumar*, V. Gund*, A. Lal"
+  title: "Miniaturized Low Power Vacuum Pump Using Pyroelectric Lithium Niobate"
+  venue: "Journal of Vacuum Science and Technology B"
+
+- type: conference
+  year: 2021
+  authors: "R. Sanghvi, D. Ni, V. Gund, Q. Ji, T. Schenkel, K. K. Afridi, A. Lal, E. Petro"
+  title: "Application of Microelectromechanical-system based RF Linear Accelerators for Ultra-High Specific Impulse Ion Propulsion"
+  venue: "AIAA Propulsion and Energy Forum and Exposition"
+
+- type: conference
+  year: 2021
+  authors: "V. Gund, B. Davaji, H. Lee, M. J. Asadi, J. Casamento, H. G. Xing, D. Jena, A. Lal"
+  title: "Towards Realizing the Low-Coercive Field Operation of Sputtered Ferroelectric Sc<sub>x</sub>Al<sub>1−x</sub>N"
+  venue: "IEEE Conference on Solid-State Sensors, Actuators, and Microsystems (Transducers)"
+
+- type: conference
+  year: 2021
+  authors: "D. Ni, V. Gund, A. Lal"
+  title: "PCB Integrated LiNbO<sub>3</sub> Pyroelectric High-Voltage Supply with Electrostatic Switch Regulator"
+  venue: "IEEE Conference on Solid-State Sensors, Actuators, and Microsystems (Transducers)"
+
+- type: conference
+  year: 2021
+  authors: "J. Casamento, V. Gund, K. Nomoto, T. Maeda, B. Davaji, M. J. Asadi, J. Wright, Y. Shao, D. A. Muller, A. Lal, H. G. Xing, D. Jena"
+  title: "Epitaxial Sc<sub>x</sub>Al<sub>1−x</sub>N: Structural, Chemical, Electrical Properties, and Ferroelectric Behavior"
+  venue: "21st International Conference on Molecular Beam Epitaxy"
+
+- type: conference
+  year: 2021
+  authors: "V. Gund, B. Davaji, H. Lee, M. J. Asadi, J. Casamento, H. G. Xing, D. Jena, A. Lal"
+  title: "Temperature-dependent Lowering of Coercive Field in 300 nm Sputtered Ferroelectric Al<sub>0.70</sub>Sc<sub>0.30</sub>N"
+  venue: "IEEE International Symposium on Applications of Ferroelectrics (ISAF)"
+
+- type: conference
+  year: 2021
+  authors: "V. Gund, A. Lal"
+  title: "Graphene-on-Polymer Flexible Vaporizable Sensor"
+  venue: "IEEE International Conference on Micro Electro Mechanical Systems (MEMS)"
+
+- type: conference
+  year: 2020
+  authors: "Y. Liu, J. Kuo, B. Davaji, V. Gund, A. Lal"
+  title: "Characterization of AlScN on CMOS Wafer"
+  venue: "IEEE Frequency Control Symposium (IFCS)"
+
+- type: journal
+  year: 2019
+  authors: "V. Gund, A. Ruyack, A. Leonardi, V. Kumar, C. K. Ober, A. Lal"
+  title: "Spatially Controlled Transience of Graphene-Polymer Electronics with Silicon Singulation"
+  venue: "Advanced Functional Materials"
+
+- type: journal
+  year: 2018
+  authors: "V. Gund, A. Ruyack, S. Ardanuc, A. Lal"
+  title: "Graphene Stress Transducer-Based Thermo-Mechanically Fractured Micro Valve"
+  venue: "Journal of Microelectromechanical Systems"
+
+- type: conference
+  year: 2017
+  authors: "V. Gund, A. Ruyack, A. Leonardi, V. Kumar, C. K. Ober, A. Lal"
+  title: "Individually detachable polymer-silicon micro-parts for vaporizable electronics"
+  venue: "IEEE Conference on Solid-State Sensors, Actuators, and Microsystems (Transducers)"
+
+- type: conference
+  year: 2016
+  authors: "V. Kumar*, V. Gund*, N. Lambert, S. Lodha, A. Lal"
+  title: "Enhanced Lithium Niobate based pyroelectric ionization for chip-scale ion mobility-based gas sensing"
+  venue: "IEEE Sensors"
+
+- type: conference
+  year: 2016
+  authors: "V. Gund, A. Ruyack, K. Camera, S. Ardanuc, C. K. Ober, A. Lal"
+  title: "Transient micropackets for silicon dioxide and polymer-based vaporizable electronics"
+  venue: "IEEE International Conference on Micro Electro Mechanical Systems (MEMS)"
+
+- type: conference
+  year: 2015
+  authors: "V. Gund, A. Ruyack, S. Ardanuc, A. Lal"
+  title: "Graphene one-shot microvalve: Towards vaporizable electronics"
+  venue: "IEEE International Conference on Micro Electro Mechanical Systems (MEMS)"
+
+- type: conference
+  year: 2015
+  authors: "V. Gund, A. Ruyack, K. Camera, S. Ardanuc, C. K. Ober, A. Lal"
+  title: "Multi-modal graphene polymer interface characterization platform for vaporizable electronics"
+  venue: "IEEE International Conference on Micro Electro Mechanical Systems (MEMS)"
+
+- type: conference
+  year: 2015
+  authors: "A. Ruyack, V. Gund, K. Camera, S. Ardanuc, C. K. Ober, A. Lal"
+  title: "Alkali metal based micro combustion using graphene micro-valve trigger"
+  venue: "IEEE International Conference on PowerMEMS"
+
+- type: conference
+  year: 2014
+  authors: "V. Gund, L. Sanchez, R. Polcawich, A. Lal"
+  title: "Low-voltage thin-film piezoelectric sense-actuate fan-pair for chip-scale gas-sensors"
+  venue: "Hilton Head Solid-State Sensors, Actuators and Microsystems Workshop"
+
+- type: conference
+  year: 2013
+  authors: "V. Gund, Y. Shi, S. Ardanuc, A. Lal"
+  title: "Low-voltage (&lt;5V) ion-mobility spectrometer array for label-free gas detection"
+  venue: "IEEE Conference on Solid-State Sensors, Actuators, and Microsystems (Transducers)"
+

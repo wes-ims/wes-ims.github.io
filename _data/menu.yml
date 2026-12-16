@@ -1,0 +1,21 @@
+# Left-hand menu. Each "category" is a bold heading; "items" are the links under it.
+# Give a category a "url" to make the heading itself a link.
+
+- category: Info
+  items:
+    - {title: Main,  url: /}
+    - {title: Bio,   url: /bio/}
+    - {title: Group, url: /group/}
+
+- category: Research
+  items:
+    - {title: Projects, url: /projects/}
+    - {title: Papers,   url: /papers/}
+
+- category: Teaching
+  url: /teaching/
+
+- category: Other
+  # To add links here later, uncomment and edit:
+  # items:
+  #   - {title: Talks, url: /talks/}
